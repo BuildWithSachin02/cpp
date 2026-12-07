@@ -41,3 +41,15 @@ int main() {
 
     return 0;
 }
+
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ g++ ShapePolymorphism.cpp -o ShapePolymorphism
+// ./ShapePolymorphism
+// This is a Circle
+// Area: 78.5
+
+// This is a Rectangle
+// Area: 50
+
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ 
+
+

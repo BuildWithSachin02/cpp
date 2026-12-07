@@ -47,3 +47,14 @@ int main() {
 
     return 0;
 }
+
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ g++ Vehicle.cpp -o Vehicle
+// ./Vehicle
+// Car engine started
+// Car is driving
+
+// Bike engine started
+// Bike is driving
+
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ 
+

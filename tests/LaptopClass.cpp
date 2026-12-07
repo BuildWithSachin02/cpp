@@ -34,3 +34,19 @@ int main() {
 
     return 0;
 }
+
+
+
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ g++ LaptopClass.cpp -o Laptop
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ ./Laptop
+// Laptop Name: HP
+// Price: 50000
+// Processor: Intel i5
+
+// Laptop Name: Dell
+// Price: 60000
+// Processor: Intel i7
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ 
+
+
+

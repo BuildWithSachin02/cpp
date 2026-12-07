@@ -50,3 +50,16 @@ int main() {
 
     return 0;
 }
+
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ g++ BankAccount.cpp -o BankAccount
+// ./BankAccount
+// Account Number: 101
+// Owner Name: Sachin
+// Balance: 5000
+// Amount Credited: 2000
+// Amount Debited: 1000
+
+// Account Number: 101
+// Owner Name: Sachin
+// Balance: 6000
+// sachin@sachin-Vivobook-ASUSLaptop-M1502YA-M1502YA:/data/sachin2026/learning-projects/c++/tests$ 
